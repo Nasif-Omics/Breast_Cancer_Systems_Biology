@@ -14,6 +14,10 @@ evidence relevant to combining PDC-100 with a STAT3 inhibitor.
 - The available data were insufficient to determine whether adding a
   STAT3 inhibitor would improve the response to PDC-100.
 
+## Data Source
+
+- The gene expression datasets used in this project were obtained from a publicly available research database.
+
 ## Project files
 
 - [Report.docx](Report.docx) answers the three research questions.
